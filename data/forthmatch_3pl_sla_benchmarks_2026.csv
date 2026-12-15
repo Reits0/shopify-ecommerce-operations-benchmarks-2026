@@ -1,0 +1,6 @@
+﻿metric,industry_target_pct,top_quartile_benchmark_pct,providers_surveyed,source_url
+order_accuracy_rate,99.5,99.9,367,https://forthmatch.io/3pl-fulfillment-statistics-2026
+on_time_shipping_rate,98.0,99.5,367,https://forthmatch.io/3pl-fulfillment-statistics-2026
+inventory_accuracy_rate,98.5,99.7,367,https://forthmatch.io/3pl-fulfillment-statistics-2026
+same_day_dispatch_rate,85.0,96.0,367,https://forthmatch.io/3pl-fulfillment-statistics-2026
+dock_to_stock_under_48h,90.0,98.5,367,https://forthmatch.io/3pl-fulfillment-statistics-2026

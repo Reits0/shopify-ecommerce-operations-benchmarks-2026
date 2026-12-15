@@ -1,0 +1,10 @@
+﻿category,metric,share_or_value,unit,count_or_scope,source_url
+reason,sizing_or_fit,39.7,percent,353 of 890 returns (28 stores),https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+reason,wrong_item_shipped,28.8,percent,Operational pick/pack error,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+reason,defective_or_damaged,17.4,percent,Product QC or transit damage,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+reason,combined_operational_errors,46.2,percent,Wrong item + defective combined,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+reason,other_reasons,14.1,percent,Changed mind or late delivery,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+resolution,cash_refund,74.3,percent,661 of 890 returns,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+resolution,store_credit,24.2,percent,215 of 890 returns (12x exchanges),https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+resolution,direct_exchange,2.0,percent,18 of 890 returns,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
+carrier,uk_return_label_avg_cost,3.77,usd,46 live paid UK carrier labels,https://forthroute.io/blog/shopify-returns-reasons-store-credit-study-2026
