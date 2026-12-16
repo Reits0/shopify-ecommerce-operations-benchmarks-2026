@@ -1,10 +1,10 @@
-﻿metric,value,unit,sample_scope,source_url
-anonymized_shopify_stores,39,stores,Multi-category Shopify merchants,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-orders_analyzed,713595,orders,Multi-merchant anonymized aggregate,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-skus_tracked,63812,skus,Multi-merchant anonymized aggregate,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-daily_inventory_logs,3295496,rows,Daily stock snapshot logs,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-total_stockout_events,27256,events,Confirmed zero-stock transitions,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-never_restocked_rate,34.3,percent,9359 of 27256 events never restocked,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-restocked_median_duration,6.0,days,n=17894 restocked SKU events,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-restocked_mean_duration,17.4,days,n=17894 restocked SKU events,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
-restocked_p90_duration,48.0,days,90th percentile tail stockout duration,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+metric,value,unit,sample_scope,source_url
+independent_shopify_stores,36,stores,Multi-category independent Shopify merchants (test/internal stores excluded),https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+orders_analyzed,672888,orders,Multi-merchant anonymized aggregate,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+skus_tracked,60935,skus,Inventory records across 36 independent stores,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+total_stockout_events,26277,events,Confirmed zero-stock transitions across 15253 variants,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+never_restocked_rate,35.2,percent,9260 of 26277 events never restocked,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+never_restocked_rate_60d_cohort,35.7,percent,Stockouts at least 60 days old (n=22276; right-censoring check),https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+restocked_median_duration,4.0,days,n=17015 restocked SKU events,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+restocked_mean_duration,14.2,days,n=17015 restocked SKU events,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
+restocked_p90_duration,41.0,days,90th percentile tail stockout duration,https://www.forthcast.io/blog/shopify-stockout-duration-benchmark-2026
